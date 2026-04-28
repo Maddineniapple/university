@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ICIDHAI 2026</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+
+</head>
+
+<body>
+
+<!-- LOADER -->
+<div id="loader"><div class="spinner"></div></div>
+
+<!-- PARTICLES -->
+<div id="tsparticles"></div>
+
+<!-- NAVBAR -->
+<nav>
+<h2>ICIDHAI 2026</h2>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#publication">Publication</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<h1>INTERNATIONAL CONFERENCE</h1>
+<h2><span id="typing"></span></h2>
+<p>31 July & 1 August 2026 | Hyderabad</p>
+
+<div id="countdown"></div>
+
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSf-stzl5TTuQIUEQlMXQltMTzXS-sOLhhi1nmDyepn1WUuRiA/viewform" class="btn">Register Now</a>
+</section>
+
+<!-- ABOUT -->
+<section id="about" data-aos="fade-up">
+<h2>About</h2>
+<p>Global platform for researchers and innovators in Digital Humanities & AI.</p>
+</section>
+
+<!-- PUBLICATION -->
+<section id="publication" data-aos="zoom-in">
+<h2>Publication</h2>
+<div class="cards">
+<div class="card">ISBN Edited Volume</div>
+<div class="card">International Journal Publication</div>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" data-aos="fade-left">
+<h2>Gallery</h2>
+<div class="gallery">
+<img src="https://source.unsplash.com/300x200/?conference">
+<img src="https://source.unsplash.com/300x200/?seminar">
+<img src="https://source.unsplash.com/300x200/?audience">
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" data-aos="fade-right">
+<h2>Contact</h2>
+<p>Email: icidhai2026@gniindia.org</p>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
